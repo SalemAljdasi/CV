@@ -4,7 +4,17 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="dark"/>
-<meta name="description" content="السيرة الذاتية الفاخرة لسالم محمد سالم الجداسي — إعلامي متخصص في العلاقات العامة والتوثيق والأرشفة الرقمية والسلامة الرقمية، مأرب، اليمن"/>
+<meta name="description" content="السيرة الذاتية الفاخرة لسالم محمد سالم الجداسي — إعلامي متخصص في العلاقات العامة والتوثيق والأرشفة الرقمية والسلامة الرقمية، وشريك مؤسس في مجموعة آفاق الرقمية، مأرب، اليمن"/>
+<meta name="theme-color" content="#06070B"/>
+<meta property="og:type" content="profile"/>
+<meta property="og:title" content="سالم الجداسي — السيرة الذاتية | Salem Aljdasy CV"/>
+<meta property="og:description" content="إعلامي يمني في العلاقات العامة والتوثيق والأرشفة الرقمية والسلامة الرقمية، وشريك مؤسس في مجموعة آفاق الرقمية — مأرب، اليمن"/>
+<meta property="og:url" content="https://SalemAljdasi.github.io/CV/"/>
+<meta property="og:locale" content="ar_YE"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Salem Aljdasy — CV"/>
+<meta name="twitter:description" content="Media professional: PR, digital documentation and archiving, digital safety — co-founder of Afaq Digital Group, Marib, Yemen"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Salem Mohammed Salem Aljdasy","alternateName":"Salem Aljdasy","jobTitle":"Media Professional — Public Relations, Digital Documentation and Archiving, Digital Safety","url":"https://SalemAljdasi.github.io/CV/","sameAs":["https://www.facebook.com/salm.aljdasy","https://x.com/SalemAljdasy","https://www.dslab-ye.org","https://salemaljdasi.github.io/afaq/"],"address":{"@type":"PostalAddress","addressLocality":"Marib","addressCountry":"YE"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Saba Region University"},"knowsAbout":["Public Relations","Digital Archiving","Digital Safety","Photography","Digital Media"]}</script>
 <link rel="icon" href="data:,"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -341,6 +351,40 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
   .edu-hero h3{font-size:25px}
   #toTop{bottom:18px;inset-inline-end:16px}
 }
+/* ---------- v2 additions: Lab impact stats, venture links, print ---------- */
+.lab-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:48px;border-top:2px solid var(--orange);border-bottom:1px solid rgba(240,125,43,.3)}
+@media(max-width:900px){.lab-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.lab-stats{grid-template-columns:1fr}}
+.lab-stat{padding:28px 20px 24px;border-inline-start:1px solid rgba(127,179,236,.18)}
+.lab-stat:first-child{border-inline-start:0}
+@media(max-width:900px){.lab-stat{border-top:1px solid rgba(127,179,236,.18)}.lab-stat:nth-child(-n+2){border-top:0}}
+.lab-stat .n{font-family:var(--font-mono);font-size:38px;line-height:1;color:#FFB27A;font-weight:700}
+.lab-stat .l{color:#9FB2C9;font-size:13px;margin-top:10px}
+.lab-note{color:#9FB2C9;font-size:13px;margin-top:16px}
+.vent-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;text-decoration:none;font-weight:600;font-size:15px;padding:10px 22px;min-height:44px;border-radius:999px;border:1px solid var(--gold);color:var(--gold-bright);transition:background .3s var(--ease),color .3s var(--ease)}
+.vent-link:hover{background:var(--gold);color:#161511}
+@media print{
+  :root{--bg:#fff;--bg2:#fff;--surface:#fff;--surface2:#fff;--surface3:#eee;--text:#111;--text2:#222;--muted:#444;--gold:#8C7340;--gold-bright:#8C7340;--gold-deep:#8C7340;--line:#bbb;--blue:#2E7CD6;--orange:#D96C1E}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.tl-item,h2 .w2,.hero-kicker,h1.hero-name,.hero-name .w,.latin,.hero-role,.portrait,.stat{opacity:1!important;transform:none!important}
+  body{background:#fff;color:#111}
+  header::before{display:none!important}
+  nav,#progress,#toTop,.marquees,.hero-cta,.btn,#copyBtn,#langBtn,.portrait .sheen,.bar{display:none!important}
+  header{min-height:0;padding:32px 0}
+  section{padding:28px 0}
+  .portrait{width:150px;height:188px}
+  .exp-card,.fact-card,.lab-svc,.goal,.ccard,.lab-stat{break-inside:avoid}
+  a{color:#111}
+  .lab{background:#fff;border-color:#bbb}
+  .lab h2 span{color:#2E7CD6}
+  .lab p,.lab-svc p,.lab-stat .l{color:#333}
+  .lab-stat .n{color:#D96C1E}
+  .edu-hero{background:#fff}
+  .chip{background:#eee!important}
+  .lab-slogan{color:#111}
+  .gold-rule{transform:none!important}
+  .tl-progress{display:none}
+}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .rv{opacity:1;transform:none}.tagline .w{opacity:1}
@@ -363,6 +407,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
   <a class="nl" href="#experience" data-ar="الخبرة" data-en="Experience">الخبرة</a>
   <a class="nl" href="#certs" data-ar="الشهادات" data-en="Certificates">الشهادات</a>
   <a class="nl" href="#lab" data-ar="مختبر السلامة الرقمية" data-en="Digital Safety Lab">مختبر السلامة الرقمية</a>
+  <a class="nl" href="#ventures" data-ar="مشاريع ومبادرات" data-en="Ventures">مشاريع ومبادرات</a>
   <a class="nl keep" href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
   <button id="langBtn" type="button" aria-label="Switch language">EN</button>
 </nav>
@@ -377,7 +422,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
     <p class="hero-kicker" data-ar="سيرة ذاتية مهنية · مأرب · اليمن" data-en="PROFESSIONAL CURRICULUM VITAE · MARIB · YEMEN">سيرة ذاتية مهنية · مأرب · اليمن</p>
     <h1 class="hero-name" data-ar="سالم محمد سالم الجداسي" data-en="Salem Mohammed Salem Aljdasy">سالم محمد سالم الجداسي</h1>
     <p class="hero-latin">SALEM ALJDASY</p>
-    <p class="hero-role" data-ar="إعلامي يعمل في <b>العلاقات العامة والإعلان</b> والتوثيق والأرشفة الرقمية، ويشارك في حماية الصحفيين في البيئة الرقمية عبر <b>مختبر السلامة الرقمية</b> في مأرب." data-en="A media professional working in <b>public relations and advertising</b> and in digital documentation and archiving, contributing to the protection of journalists online through the <b>Digital Safety Lab</b> in Marib.">إعلامي يعمل في <b>العلاقات العامة والإعلان</b> والتوثيق والأرشفة الرقمية، ويشارك في حماية الصحفيين في البيئة الرقمية عبر <b>مختبر السلامة الرقمية</b> في مأرب.</p>
+    <p class="hero-role" data-ar="إعلامي يعمل في <b>العلاقات العامة والإعلان</b> والتوثيق والأرشفة الرقمية، ويشارك في حماية الصحفيين في البيئة الرقمية عبر <b>مختبر السلامة الرقمية</b> في مأرب، وهو <b>شريك مؤسس في مجموعة آفاق الرقمية</b>." data-en="A media professional working in <b>public relations and advertising</b> and in digital documentation and archiving, contributing to the protection of journalists online through the <b>Digital Safety Lab</b> in Marib, and a <b>co-founder of Afaq Digital Group</b>.">إعلامي يعمل في <b>العلاقات العامة والإعلان</b> والتوثيق والأرشفة الرقمية، ويشارك في حماية الصحفيين في البيئة الرقمية عبر <b>مختبر السلامة الرقمية</b> في مأرب، وهو <b>شريك مؤسس في مجموعة آفاق الرقمية</b>.</p>
     <div class="hero-cta">
       <a class="btn btn-gold" href="#contact" data-ar="التواصل" data-en="Contact">التواصل</a>
       <a class="btn btn-ghost" href="#experience" data-ar="الخبرة المهنية" data-en="Professional experience">الخبرة المهنية</a>
@@ -444,6 +489,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
         <div class="fact"><span data-ar="الجامعة" data-en="University">الجامعة</span><strong data-ar="جامعة إقليم سبأ" data-en="Saba Region University">جامعة إقليم سبأ</strong></div>
         <div class="fact"><span data-ar="اللغات" data-en="Languages">اللغات</span><strong data-ar="العربية (أم) · الإنجليزية (قيد التطوير)" data-en="Arabic (native) · English (developing)">العربية (أم) · الإنجليزية (قيد التطوير)</strong></div>
         <div class="fact"><span data-ar="جواز السفر" data-en="Passport">جواز السفر</span><strong data-ar="يمني ساري المفعول" data-en="Valid Yemeni passport">يمني ساري المفعول</strong></div>
+        <div class="fact"><span data-ar="تاريخ الميلاد" data-en="Date of birth">تاريخ الميلاد</span><strong data-ar="21 أغسطس 2001" data-en="21 August 2001">21 أغسطس 2001</strong></div>
       </aside>
     </div>
   </div>
@@ -494,6 +540,16 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
         <h3 data-ar="الإلقاء والعرض والتقديم" data-en="Public speaking and presenting">الإلقاء والعرض والتقديم</h3>
         <p data-ar="مهارات عرض وإلقاء معتمدة، وتأهيل في تقديم المذيعين والتقديم الإذاعي والتلفزيوني" data-en="Certified presentation and public speaking skills, with training in broadcasting and radio and TV presenting">مهارات عرض وإلقاء معتمدة، وتأهيل في تقديم المذيعين والتقديم الإذاعي والتلفزيوني</p>
       </article>
+      <article class="exp-card c6 rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg></div>
+        <h3 data-ar="المونتاج وإنتاج الفيديو" data-en="Video montage and production">المونتاج وإنتاج الفيديو</h3>
+        <p data-ar="مونتاج احترافي وإنتاج فيديو بالذكاء الاصطناعي (Flow / Veo)، من العروض التقديمية إلى الفيديوهات التعريفية، مع تعليق صوتي عربي فصيح" data-en="Professional montage and AI-assisted video production (Flow / Veo), from presentation decks to awareness videos, with formal Arabic voiceover">مونتاج احترافي وإنتاج فيديو بالذكاء الاصطناعي (Flow / Veo)، من العروض التقديمية إلى الفيديوهات التعريفية، مع تعليق صوتي عربي فصيح</p>
+      </article>
+      <article class="exp-card c6 rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6M13 4l-2 16"/></svg></div>
+        <h3 data-ar="تطوير المواقع والمشاريع الرقمية" data-en="Web development and digital projects">تطوير المواقع والمشاريع الرقمية</h3>
+        <p data-ar="بناء مواقع ومشاريع رقمية كاملة، منها موقع مجموعة آفاق الرقمية ومنصة شركائها، مع التحقق والاختبار قبل النشر" data-en="Building complete websites and digital projects, including the Afaq Digital Group site and its partners platform, verified and tested before publishing">بناء مواقع ومشاريع رقمية كاملة، منها موقع مجموعة آفاق الرقمية ومنصة شركائها، مع التحقق والاختبار قبل النشر</p>
+      </article>
     </div>
   </div>
 </section>
@@ -508,6 +564,13 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
       <div class="gold-rule"></div>
     </div>
     <div class="timeline">
+      <div class="tl-item now rv">
+        <div class="tl-dot"></div>
+        <div class="tl-date">2026 — PRESENT</div>
+        <h3 data-ar="شريك مؤسس" data-en="Co-founder">شريك مؤسس</h3>
+        <div class="tl-org" data-ar="مجموعة آفاق الرقمية · التسويق الرقمي والخدمات التقنية والتجارة الإلكترونية" data-en="Afaq Digital Group · Digital marketing, tech services and e-commerce">مجموعة آفاق الرقمية · التسويق الرقمي والخدمات التقنية والتجارة الإلكترونية</div>
+        <p data-ar="شارك في تأسيس مجموعة آفاق الرقمية في 5 ديسمبر 2026 مع أربعة شركاء مؤسسين، بثلاث علامات: آفاق ميديا للتسويق الرقمي، وآفاق شيلد للأمن الرقمي، وآفاق ستور للتجارة الإلكترونية." data-en="Co-founded Afaq Digital Group on 5 December 2026 with four founding partners, under three brands: Afaq Media for digital marketing, Afaq Shield for digital security, and Afaq Store for e-commerce.">شارك في تأسيس مجموعة آفاق الرقمية في 5 ديسمبر 2026 مع أربعة شركاء مؤسسين، بثلاث علامات: آفاق ميديا للتسويق الرقمي، وآفاق شيلد للأمن الرقمي، وآفاق ستور للتجارة الإلكترونية.</p>
+      </div>
       <div class="tl-item now rv">
         <div class="tl-dot"></div>
         <div class="tl-date">2026 — PRESENT</div>
@@ -607,6 +670,40 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
         <div class="lab-svc"><div class="n">03</div><div><h3 data-ar="الاستجابة الطارئة" data-en="Emergency Response">الاستجابة الطارئة</h3><p data-ar="دعم سريع عند اختراق الحسابات أو تسرب البيانات واستعادتها وتأمينها" data-en="Rapid support when accounts are breached or data leaks, recovery and securing">دعم سريع عند اختراق الحسابات أو تسرب البيانات واستعادتها وتأمينها</p></div></div>
       </div>
     </div>
+    <div class="lab-stats rv">
+      <div class="lab-stat"><div class="n">67</div><div class="l" data-ar="مستفيداً وجهةً خلال يناير – نوفمبر 2026" data-en="beneficiaries and entities, Jan – Nov 2026">مستفيداً وجهةً خلال يناير – نوفمبر 2026</div></div>
+      <div class="lab-stat"><div class="n">78</div><div class="l" data-ar="قضية" data-en="cases">قضية</div></div>
+      <div class="lab-stat"><div class="n">166</div><div class="l" data-ar="مخالفة عبر 166 تدخلاً" data-en="violations addressed through 166 interventions">مخالفة عبر 166 تدخلاً</div></div>
+      <div class="lab-stat"><div class="n">85.9%</div><div class="l" data-ar="نسبة إنجاز القضايا" data-en="case completion rate">نسبة إنجاز القضايا</div></div>
+      <div class="lab-stat"><div class="n">3</div><div class="l" data-ar="هجمات سيبرانية كبرى صُدّت في الربع الأول دون أي اختراق" data-en="major cyberattacks repelled in Q1, zero breaches">هجمات سيبرانية كبرى صُدّت في الربع الأول دون أي اختراق</div></div>
+    </div>
+    <p class="lab-note rv" data-ar="الأرقام من الملخص الرسمي لأنشطة المختبر، يناير – نوفمبر 2026." data-en="Figures from the Lab’s official activities summary, January – November 2026.">الأرقام من الملخص الرسمي لأنشطة المختبر، يناير – نوفمبر 2026.</p>
+  </div>
+</section>
+
+<!-- Ventures -->
+<section id="ventures">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-num">06</div>
+      <h2 data-ar="مشاريع ومبادرات" data-en="Ventures and initiatives">مشاريع ومبادرات</h2>
+      <p data-ar="مشاريع أسسها أو يقودها، بأثر موثّق وروابط حيّة" data-en="Ventures he founded or leads, with documented impact and live links">مشاريع أسسها أو يقودها، بأثر موثّق وروابط حيّة</p>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="exp-grid">
+      <article class="exp-card c6 rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18M12 3c-3 3.5-3 14 0 18"/></svg></div>
+        <h3 data-ar="مجموعة آفاق الرقمية" data-en="Afaq Digital Group">مجموعة آفاق الرقمية</h3>
+        <p data-ar="شريك مؤسس منذ 5 ديسمبر 2026. شركة للتسويق الرقمي والخدمات التقنية والتجارة الإلكترونية بثلاث علامات: آفاق ميديا، وآفاق شيلد، وآفاق ستور — مع موقع حي ومنصة شركاء." data-en="Co-founder since 5 December 2026. A digital marketing, tech services and e-commerce company under three brands: Afaq Media, Afaq Shield and Afaq Store — with a live site and partners platform.">شريك مؤسس منذ 5 ديسمبر 2026. شركة للتسويق الرقمي والخدمات التقنية والتجارة الإلكترونية بثلاث علامات: آفاق ميديا، وآفاق شيلد، وآفاق ستور — مع موقع حي ومنصة شركاء.</p>
+        <a class="vent-link" href="https://salemaljdasi.github.io/afaq/" target="_blank" rel="noopener" data-ar="زيارة موقع آفاق ←" data-en="Visit the Afaq site →">زيارة موقع آفاق ←</a>
+      </article>
+      <article class="exp-card c6 rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg></div>
+        <h3 data-ar="أعمال مختارة · مختبر السلامة الرقمية" data-en="Selected works · Digital Safety Lab">أعمال مختارة · مختبر السلامة الرقمية</h3>
+        <p data-ar="العرض التقديمي التفاعلي للمختبر وسلسلة الفيديوهات التعريفية (v5 – v8) بأرقام المختبر الرسمية وصوت المذيع، من إنتاج 2026." data-en="The Lab’s interactive presentation deck and its awareness video series (v5–v8) with the Lab’s official figures and announcer voice, produced in 2026.">العرض التقديمي التفاعلي للمختبر وسلسلة الفيديوهات التعريفية (v5 – v8) بأرقام المختبر الرسمية وصوت المذيع، من إنتاج 2026.</p>
+        <a class="vent-link" href="https://www.dslab-ye.org" target="_blank" rel="noopener" data-ar="زيارة موقع المختبر ←" data-en="Visit the Lab website →">زيارة موقع المختبر ←</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -614,7 +711,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
 <section>
   <div class="wrap">
     <div class="sec-head rv">
-      <div class="sec-num">06</div>
+      <div class="sec-num">07</div>
       <h2 data-ar="المهارات" data-en="Skills">المهارات</h2>
       <div class="gold-rule"></div>
     </div>
@@ -635,6 +732,10 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
       <span class="tag" data-ar="الخبر الرياضي" data-en="Sports news">الخبر الرياضي</span>
       <span class="tag" data-ar="إدارة المعلومات والمعرفة" data-en="Information and knowledge management">إدارة المعلومات والمعرفة</span>
       <span class="tag" data-ar="التحول الرقمي والذكاء الاصطناعي في الأرشفة" data-en="Digital transformation and AI in archiving">التحول الرقمي والذكاء الاصطناعي في الأرشفة</span>
+      <span class="tag" data-ar="المونتاج وإنتاج الفيديو" data-en="Video montage and production">المونتاج وإنتاج الفيديو</span>
+      <span class="tag" data-ar="الإنتاج بالذكاء الاصطناعي · Flow / Veo" data-en="AI-assisted production · Flow / Veo">الإنتاج بالذكاء الاصطناعي · Flow / Veo</span>
+      <span class="tag" data-ar="تطوير المواقع" data-en="Web development">تطوير المواقع</span>
+      <span class="tag" data-ar="إدارة المشاريع الرقمية" data-en="Digital project management">إدارة المشاريع الرقمية</span>
     </div>
   </div>
 </section>
@@ -643,12 +744,13 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
 <section class="research">
   <div class="wrap">
     <div class="sec-head center rv">
-      <div class="sec-num">07</div>
+      <div class="sec-num">08</div>
       <h2 data-ar="الطموح الأكاديمي والبحثي" data-en="Academic and research ambition">الطموح الأكاديمي والبحثي</h2>
       <div class="gold-rule"></div>
     </div>
     <p class="research-quote rv" data-ar="«الاتصال المؤسسي الاستراتيجي في المؤسسات الإعلامية اليمنية: دور الأرشفة الرقمية والسلامة المعلوماتية في بناء الثقة وتعزيز الذاكرة المؤسسية»" data-en="“Strategic institutional communication in Yemeni media organisations: the role of digital archiving and information safety in building trust and strengthening institutional memory”">«الاتصال المؤسسي الاستراتيجي في المؤسسات الإعلامية اليمنية: دور الأرشفة الرقمية والسلامة المعلوماتية في بناء الثقة وتعزيز الذاكرة المؤسسية»</p>
     <p style="text-align:center;color:var(--muted);max-width:620px;margin:24px auto 0" class="rv" data-ar="المقترح البحثي الأولي لدراسة الماجستير التي أستعد لها للعام الأكاديمي 2027 · 2028" data-en="The initial research proposal for the Master degree I am preparing for, academic year 2027 · 2028">المقترح البحثي الأولي لدراسة الماجستير التي أستعد لها للعام الأكاديمي 2027 · 2028</p>
+    <p style="text-align:center;max-width:620px;margin:16px auto 0" class="rv" data-ar="أُجهّز حالياً طلب <b>منحة Türkiye Scholarships</b> للعام 2027–2028 — نافذة التقديم 10 يناير – 20 فبراير 2027، للبرامج التي تُدرَّس بالتركية." data-en="I am currently preparing my <b>Türkiye Scholarships</b> application for 2027–2028 — application window 10 January – 20 February 2027, for Turkish-taught programmes.">أُجهّز حالياً طلب <b>منحة Türkiye Scholarships</b> للعام 2027–2028 — نافذة التقديم 10 يناير – 20 فبراير 2027، للبرامج التي تُدرَّس بالتركية.</p>
     <div class="goal-grid">
       <div class="goal rv" data-ar="الاتصال الاستراتيجي والعلاقات العامة الدولية" data-en="Strategic communication and international PR">الاتصال الاستراتيجي والعلاقات العامة الدولية</div>
       <div class="goal rv" data-ar="إدارة السمعة والصورة المؤسسية" data-en="Reputation and institutional image management">إدارة السمعة والصورة المؤسسية</div>
@@ -663,7 +765,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
 <!-- Contact -->
 <section class="contact" id="contact">
   <div class="wrap">
-    <div class="sec-num rv">08</div>
+    <div class="sec-num rv">09</div>
     <h2 class="rv" data-ar="التواصل والتعاون المهني" data-en="Contact and professional collaboration">التواصل والتعاون المهني</h2>
     <p class="rv" data-ar="أرحّب بفرص التعاون مع المنظمات والمؤسسات الإعلامية في مجالات التوثيق، والأرشفة الرقمية، والسلامة الرقمية، والعلاقات العامة. للتواصل المباشر:" data-en="I welcome opportunities to work with organisations and media institutions in documentation, digital archiving, digital safety, and public relations. For direct contact:">أرحّب بفرص التعاون مع المنظمات والمؤسسات الإعلامية في مجالات التوثيق، والأرشفة الرقمية، والسلامة الرقمية، والعلاقات العامة. للتواصل المباشر:</p>
     <div class="contact-cards rv">
@@ -672,7 +774,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
       <div class="ccard"><span data-ar="الموقع" data-en="Location">الموقع</span><strong style="direction:inherit;font-family:var(--font-body)" data-ar="مأرب · الجمهورية اليمنية" data-en="Marib · Republic of Yemen">مأرب · الجمهورية اليمنية</strong></div>
     </div>
     <div class="social-row rv">
-      <a class="soc" href="https://www.facebook.com/share/1KZCBCkwB3/" target="_blank" rel="noopener" aria-label="Facebook — سالم الجداسي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg><span data-ar="Facebook — سالم الجداسي" data-en="Facebook — سالم الجداسي">Facebook — سالم الجداسي</span></a>
+      <a class="soc" href="https://www.facebook.com/salm.aljdasy" target="_blank" rel="noopener" aria-label="Facebook — سالم الجداسي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg><span data-ar="Facebook — سالم الجداسي" data-en="Facebook — سالم الجداسي">Facebook — سالم الجداسي</span></a>
       <a class="soc" href="https://x.com/SalemAljdasy" target="_blank" rel="noopener" aria-label="X — SalemAljdasy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span data-ar="X — SalemAljdasy" data-en="X — SalemAljdasy">X — SalemAljdasy</span></a>
     </div>
     <div class="rv">
@@ -685,7 +787,7 @@ body.lang-in .hero-text>*:nth-child(5){animation-delay:.32s}
 
 <footer>
   <div class="fl">SALEM ALJDASY</div>
-  <div style="margin-top:8px" data-ar="سالم محمد سالم الجداسي · إعلامي ومتخصص توثيق وأرشفة رقمية وسلامة رقمية · مأرب، اليمن" data-en="Salem Mohammed Salem Aljdasy · Media professional, digital archiving and digital safety specialist · Marib, Yemen">سالم محمد سالم الجداسي · إعلامي ومتخصص توثيق وأرشفة رقمية وسلامة رقمية · مأرب، اليمن</div>
+  <div style="margin-top:8px" data-ar="سالم محمد سالم الجداسي · إعلامي ومتخصص توثيق وأرشفة رقمية وسلامة رقمية · شريك مؤسس في مجموعة آفاق الرقمية · مأرب، اليمن" data-en="Salem Mohammed Salem Aljdasy · Media professional, digital archiving and digital safety specialist · Co-founder of Afaq Digital Group · Marib, Yemen">سالم محمد سالم الجداسي · إعلامي ومتخصص توثيق وأرشفة رقمية وسلامة رقمية · شريك مؤسس في مجموعة آفاق الرقمية · مأرب، اليمن</div>
 </footer>
 
 <button id="toTop" type="button" aria-label="العودة إلى الأعلى">↑</button>
